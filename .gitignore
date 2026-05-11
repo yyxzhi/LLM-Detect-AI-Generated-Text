@@ -1,0 +1,26 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Credentials
+.kaggle/
+kaggle.json
+*.env
+
+# Large local artifacts
+models/
+output/
+resources/
+plies-and-ultra/
+code/train1.csv
+data/train_v2_drcat_02.csv
+
+# Generated checkpoints and submissions
+checkpoint-*/
+*.pt
+*.pth
+*.bin
+*.h5
+submission.csv
+sub_*.csv
